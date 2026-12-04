@@ -6,7 +6,8 @@ import datetime
 import requests
 import streamlit as st
 
-API_URL ="http://127.0.0.1:8001/predict"
+#API_URL ="http://127.0.0.1:8001/predict"
+API_URL =  "https://taxifare-api-429570139410.europe-west1.run.app/predict"
 
 st.title("TaxiFare")
 
